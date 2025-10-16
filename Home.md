@@ -10,7 +10,7 @@ Esta guía funciona como un Database colaborativo, donde la idea es que todos po
 
 ¡Comencemos! 🚦
 
-### 📄 Contenido
+### * 📄 Contenido
 
 - 🔀 [Git, GitHub y VS Code](Resumen)
   - 🛠️ Cómo crear un repositorio
