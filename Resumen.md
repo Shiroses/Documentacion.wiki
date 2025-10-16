@@ -262,6 +262,28 @@ De esta forma, puedes usar `fetch` para mantenerte informado de los cambios en e
 
 ---
 
+#### * 🖥️ Fetch desde VS Code
+
+1. **En la ventana de control de versiones y en la pestaña de historial**  
+   Podemos ver varios botones de izquierda a derecha: el selector de ramas, volver al punto actual de la rama, fetch, pull, push y actualizar el historial.
+
+   ![Botones de control de versiones en VS Code](https://github.com/Shiroses/Documentacion/blob/main/Resources/Images/PVSCodePag1.png)
+
+   Vamos a enfocarnos en las ramas y en fetch.  
+   - Con el botón de **ramas** puedes cambiar qué ramas se muestran en la pestaña del historial.
+   - Con el botón de **fetch** traes los cambios del repositorio remoto al historial **sin aplicarlos**. Además, podrás ver una previsualización de los cambios si los seleccionas.
+
+2. Haz clic en el botón de fetch para traer los cambios.  
+   Verás que aparece un commit de otro color; estos colores son autoasignados para facilitar la diferenciación de las ramas. Ahora puedes previsualizar los cambios haciendo clic en el commit y seleccionando el archivo editado.
+
+   En la previsualización se abren dos ventanas: a la izquierda el archivo viejo y a la derecha el más nuevo. Las líneas rojas indican datos borrados y las verdes, datos agregados.
+
+   ![Previsualización de cambios](https://github.com/Shiroses/Documentacion/blob/main/Resources/Images/PVSCodePag2.png)
+
+Ya tienes los cambios del repositorio remoto. Ahora hay que combinarlos con la rama principal usando un `merge`.
+
+---
+
 ##### * 🔀 ¿Qué es Merge?
 
 Si estás de acuerdo con los cambios traídos con `fetch`, puedes combinarlos con tu rama local usando `merge`.  
@@ -295,29 +317,7 @@ Ahora vamos a hacer lo mismo desde la interfaz de VS Code.
 
 ---
 
-#### * 🖥️ Fetch desde VS Code
-
-1. **En la ventana de control de versiones y en la pestaña de historial**  
-   Podemos ver varios botones de izquierda a derecha: el selector de ramas, volver al punto actual de la rama, fetch, pull, push y actualizar el historial.
-
-   ![Botones de control de versiones en VS Code](https://github.com/Shiroses/Documentacion/blob/main/Resources/Images/PVSCodePag1.png)
-
-   Vamos a enfocarnos en las ramas y en fetch.  
-   - Con el botón de **ramas** puedes cambiar qué ramas se muestran en la pestaña del historial.
-   - Con el botón de **fetch** traes los cambios del repositorio remoto al historial **sin aplicarlos**. Además, podrás ver una previsualización de los cambios si los seleccionas.
-
-2. Haz clic en el botón de fetch para traer los cambios.  
-   Verás que aparece un commit de otro color; estos colores son autoasignados para facilitar la diferenciación de las ramas. Ahora puedes previsualizar los cambios haciendo clic en el commit y seleccionando el archivo editado.
-
-   En la previsualización se abren dos ventanas: a la izquierda el archivo viejo y a la derecha el más nuevo. Las líneas rojas indican datos borrados y las verdes, datos agregados.
-
-   ![Previsualización de cambios](https://github.com/Shiroses/Documentacion/blob/main/Resources/Images/PVSCodePag2.png)
-
-Ya tienes los cambios del repositorio remoto. Ahora hay que combinarlos con la rama principal usando un `merge`.
-
----
-
-##### * 🔀 Merge desde VS Code
+#### * 🔀 Merge desde VS Code
 
 En VS Code no se puede hacer un merge directamente desde la interfaz, pero puedes hacerlo usando un **pull**, que explico a continuación.
 
