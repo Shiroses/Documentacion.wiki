@@ -1,4 +1,4 @@
-# 🚀 Documentación Básica General
+## 🚀 Documentación Básica General
 Bienvenido a esta guía práctica donde discutiremos sobre como manejar y usar tus proyectos de manera eficiente y otras cosas básicas.
 
 Esta guía funciona como un Database colaborativo, donde la idea es que todos podamos aportar, aprender y apoyarnos mutuamente, compartiendo conocimientos y buenas prácticas.
@@ -10,9 +10,9 @@ Esta guía funciona como un Database colaborativo, donde la idea es que todos po
 
 ¡Comencemos! 🚦
 
-## 📄 Contenido
+### 📄 Contenido
 
-### 🔹 [Git, GitHub y VS Code](Resumen)
-- 🛠️ [Cómo crear un repositorio](Crear-un-repositorio)
-- 📝 [Cómo hacer stage, commit y push](Hacer-commits)
-- 🔄 [Uso de fetch, pull y merge](Fetch-pull-merge)
+- 🔹 [Git, GitHub y VS Code](Resumen)
+  - 🛠️ [Cómo crear un repositorio](Crear-un-repositorio)
+  - 📝 [Cómo hacer stage, commit y push](Hacer-commits)
+  - 🔄 [Uso de fetch, pull y merge](Fetch-pull-merge)
