@@ -12,7 +12,7 @@ Esta guía funciona como un Database colaborativo, donde la idea es que todos po
 
 ### * 📄 Contenido
 
-- 🔀 [Git, GitHub y VS Code](Git Github y VS Code)
+- 🔀 [Git, GitHub y VS Code](Git)
   - 🛠️ Cómo crear un repositorio
   - 📝 Cómo hacer stage, commit y push
   - 🔄 Uso de fetch, pull y merge
