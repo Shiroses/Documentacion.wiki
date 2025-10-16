@@ -16,11 +16,11 @@
 
 ## 🚀 **Empezando con GitHub**
 
-### Creando un nuevo repositorio
+### * 🛠️ Creando un nuevo repositorio
 
 Para empezar un repositorio hay dos formas principales de hacerlo: directamente desde GitHub o desde un editor como Visual Studio Code (VS Code). ¡Vamos paso a paso!
 
-#### 🟢 **Como crear un repositorio desde GitHub**
+#### * 📦 **Como crear un repositorio desde GitHub**
 
 1. **Ir a la página principal de GitHub**  
   Haz clic en el botón verde o en la parte superior derecha y selecciona "Crear nuevo repositorio".
@@ -45,7 +45,7 @@ Para empezar un repositorio hay dos formas principales de hacerlo: directamente 
 
 ---
 
-#### 💻 Configuración de Visual Studio Code
+#### * 🖥️ Configuración de Visual Studio Code
 
 4. **Abrir VS Code**  
    Selecciona la carpeta donde vas a almacenar tu repositorio.
@@ -73,7 +73,7 @@ Para empezar un repositorio hay dos formas principales de hacerlo: directamente 
 
 ---
 
-### 🟣 Cómo crear un repositorio desde VS Code
+#### * 📦 Cómo crear un repositorio desde VS Code
 
 1. **Abrir VS Code y crear una carpeta**  
    Abre VS Code, selecciona una nueva carpeta y crea un archivo, por ejemplo: `README.md`.
@@ -108,19 +108,19 @@ En resumen, crear y conectar un repositorio en GitHub es un proceso sencillo tan
 
 ---
 
-### 🚩 Haciendo tu primer commit
+### * 🚩 Haciendo tu primer commit
 
 Una vez que tengas tu repositorio creado y conectado con VS Code, puedes empezar a enviar cambios desde tu editor al repositorio en GitHub.
 
 Existen varias formas de hacerlo. Aquí veremos las más comunes: usando la **terminal integrada** y la **interfaz gráfica de VS Code**. ¡Empecemos!
 
-> 💡 **Recuerda:**  
+> 💭 **Recuerda:**  
 > Un *commit* es como un "guardado" del estado de tus archivos editados.  
 > Esto te permite corregir errores, ver el historial de cambios y saber quién hizo cada modificación.
 
 ---
 
-#### 💻 Commit desde la terminal integrada
+#### * 💻 Commit desde la terminal integrada
 
 1. **Abrir la terminal integrada**  
    Usa el atajo `Ctrl + Shift + ñ` o ``Ctrl + Shift + ` `` para abrir una nueva terminal, o ve al menú `Terminal` en la parte superior y selecciona `Nueva Terminal`.
@@ -163,13 +163,14 @@ Existen varias formas de hacerlo. Aquí veremos las más comunes: usando la **te
    git push origin main
    ```
 
-> Recuerda: `main` es la rama principal. Cambia estos valores con los nombres respectivos
+> 💭 **Recuerda**
+> `main` es la rama principal. Cambia estos valores con los nombres respectivos en tu repositorio
 
 Con esto terminamos de hacer el commit desde la terminal. Como puedes ver, es un proceso sencillo y rápido que te permitirá mantener tu proyecto actualizado en GitHub.
 
 ---
 
-#### 🟣 Commit desde VS Code
+#### * 🖥️ Commit desde VS Code
 
 1. **Ir al control de versiones**  
    Haz clic en el ícono de control de versiones (generalmente tres puntos unidos formando una ramificación) en la barra lateral izquierda.
@@ -190,7 +191,7 @@ Con esto terminamos de hacer el commit desde la terminal. Como puedes ver, es un
 3. **Hacer el commit**  
    Una vez seleccionados los archivos, aparecerán como preparados y el botón de **Commit** se volverá azul. Escribe un mensaje descriptivo y haz clic en el botón para realizar el commit.
 
-> 📝 **Recuerda:**  
+> 💭 **Recuerda:**  
 > El mensaje del commit debe ser claro y explicar brevemente qué cambios realizaste. Esto facilita el seguimiento y la colaboración en el proyecto.
 
    ![Botón de commit](https://github.com/Shiroses/Documentacion/blob/main/Resources/Images/ComVSCodePag1.2.png)
@@ -206,7 +207,7 @@ Realizar commits y publicar tus cambios en GitHub desde VS Code es un proceso se
 
 ---
 
-### 🔄 Trayendo cambios desde el repositorio remoto
+### * 🚚 Trayendo cambios desde el repositorio remoto
 
 A veces estamos trabajando desde dos dispositivos o hay varias personas colaborando en el mismo proyecto. En estos casos, es importante mantener el proyecto local sincronizado con el repositorio remoto. Para esto existen dos comandos principales: **pull** y **fetch**.
 
@@ -221,13 +222,13 @@ Aunque son parecidos, se usan de manera diferente:
 
 ---
 
-- 🟣 Situación Fetch
+- 🔎 Situación Fetch
 
 Imagina que es un proyecto de dos personas: tu compañero hizo unos cambios en la noche y ahora tú necesitas continuar con el proyecto. Veamos cómo hacerlo de forma segura.
 
 ---
 
-#### 💻 Fetch desde la Terminal
+#### * 💻 Fetch desde la Terminal
 
 1. **Abrir la terminal integrada en VS Code**  
    Usa el atajo `Ctrl + Shift + ñ` o ve al menú `Terminal` y selecciona `Nueva Terminal`.
@@ -261,12 +262,14 @@ De esta forma, puedes usar `fetch` para mantenerte informado de los cambios en e
 
 ---
 
-##### 🔀 ¿Qué es Merge y cómo se usa en la Terminal?
+##### * 🔀 ¿Qué es Merge?
 
-Si estás de acuerdo con los cambios traídos con `fetch`, puedes combinarlos con tu rama local usando **merge**.  
+Si estás de acuerdo con los cambios traídos con `fetch`, puedes combinarlos con tu rama local usando `merge`.  
 El comando `merge` en Git sirve para unir dos ramas, integrando los cambios de una en otra.
 
 ---
+
+#### * 💻 Merge desde la Terminal
 
 5. **Confirma que estás en tu rama principal (`main`)**  
    Ejecuta:
@@ -292,7 +295,7 @@ Ahora vamos a hacer lo mismo desde la interfaz de VS Code.
 
 ---
 
-#### 💻 Fetch desde VS Code
+#### * 🖥️ Fetch desde VS Code
 
 1. **En la ventana de control de versiones y en la pestaña de historial**  
    Podemos ver varios botones de izquierda a derecha: el selector de ramas, volver al punto actual de la rama, fetch, pull, push y actualizar el historial.
@@ -314,7 +317,7 @@ Ya tienes los cambios del repositorio remoto. Ahora hay que combinarlos con la r
 
 ---
 
-##### 🔀 Merge desde VS Code
+##### * 🔀 Merge desde VS Code
 
 En VS Code no se puede hacer un merge directamente desde la interfaz, pero puedes hacerlo usando un **pull**, que explico a continuación.
 
@@ -322,7 +325,7 @@ En VS Code no se puede hacer un merge directamente desde la interfaz, pero puede
 
 ---
 
-#### 💻 Pull desde la Terminal
+#### * 💻 Pull desde la Terminal
 
 Para hacer un pull (es decir, hacer un fetch y merge automáticamente)
 
@@ -336,7 +339,7 @@ Con este comando traerás y aplicarás los cambios del repositorio remoto a tu p
 
 ---
 
-#### 💻 Pull desde VS Code
+#### * 🖥️ Pull desde VS Code
 
 Para hacer un pull desde VS Code
 1. **En la ventana de control de versiones**
