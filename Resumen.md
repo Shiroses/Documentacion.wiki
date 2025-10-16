@@ -317,7 +317,7 @@ Ahora vamos a hacer lo mismo desde la interfaz de VS Code.
 
 ---
 
-#### * 🔀 Merge desde VS Code
+#### * 🖥️ Merge desde VS Code
 
 En VS Code no se puede hacer un merge directamente desde la interfaz, pero puedes hacerlo usando un **pull**, que explico a continuación.
 
