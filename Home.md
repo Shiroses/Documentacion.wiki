@@ -1,4 +1,4 @@
-# 🚀 Guía Básica de Git y GitHub
+## 🚀 Guía Básica de Git y GitHub
 Bienvenido a esta guía práctica donde aprenderás a utilizar Git y GitHub para gestionar y colaborar en tus proyectos de manera eficiente. Aquí descubrirás los conceptos y pasos esenciales para:
 
 - 📁 Crear un repositorio desde cero.
