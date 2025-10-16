@@ -1,4 +1,4 @@
-## 🚀 Documentación Básica General
+# 🚀 Documentación Básica General
 Bienvenido a esta guía práctica donde discutiremos sobre como manejar y usar tus proyectos de manera eficiente y otras cosas básicas.
 
 Esta guía funciona como un Database colaborativo, donde la idea es que todos podamos aportar, aprender y apoyarnos mutuamente, compartiendo conocimientos y buenas prácticas.
