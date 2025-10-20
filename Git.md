@@ -357,7 +357,7 @@ Para hacer un pull desde VS Code
 
 Realizar fetch, merge y pull es fundamental para mantener tu proyecto actualizado y sincronizado, especialmente cuando trabajas en equipo. Ya sea desde la terminal o desde la interfaz de VS Code, estos comandos te ayudarán a colaborar de manera eficiente y segura.
 
-## **Ramas y cómo usarlas**
+### * **Ramas y cómo usarlas**
 
 Las ramas en Git son una característica fundamental que permite desarrollar diferentes versiones de un proyecto de una forma aislada y mantener un historial de los cambios. Es como una línea paralela de trabajo que parte de un punto específico en el historial del repositorio.
 
@@ -374,7 +374,7 @@ Cuando creas una rama nueva, estás copiando el estado actual del proyecto. Esto
 
 ---
 
-### **Creando ramas en la terminal**
+#### * **Creando ramas en la terminal**
 
 Para crear una **nueva rama** además de la principal *(comúnmente llamada: `main` o `master`)* lo podemos hacer desde la terminal con `branch` y con `checkout`:
 
@@ -447,7 +447,7 @@ Y asi de rapido se pueden crear nuevas ramas apartir de ramas o commits ya exist
 
 ---
 
-### **Creando ramas en VS Code**
+#### * **Creando ramas en VS Code**
 
 Para crear ramas desde VS Code vamos a trabajar desde la página de control de versiones y nos vamos a enfocar en la *`pestaña de gráfica`* y *`cambios`*:
 
@@ -499,7 +499,7 @@ Y así de sencillo podemos crear y cambiar de ramas en VS Code.
 
 ---
 
-### **Borrando ramas en la terminal y VS Code**
+#### * **Borrando ramas en la terminal y VS Code**
 
 En esta pequeña sección vamos a revisar las raras ocasiones en las que es necesario eliminar ramas y cómo hacerlo. Esto puede suceder por varias razones:
 
