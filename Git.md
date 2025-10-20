@@ -28,7 +28,7 @@ Para empezar un repositorio hay dos formas principales de hacerlo: directamente 
 1. **Ir a la página principal de GitHub**  
   Haz clic en el botón verde o en la parte superior derecha y selecciona "Crear nuevo repositorio".
 
-  ![Crear repositorio](https://github.com/Shiroses/Documentacion/blob/main/Resources/Images/CGit.png)
+    ![Crear repositorio](https://github.com/Shiroses/Documentacion/blob/main/Resources/Git_Github_Y_VSCode/Images/CGit.png)
 
 2. **Configurando el repositorio**  
   En la siguiente pantalla podremos:  
@@ -37,12 +37,12 @@ Para empezar un repositorio hay dos formas principales de hacerlo: directamente 
     - Definir si será público o privado (esto determina la visibilidad).  
   Cuando tengamos los datos en orden podremos hacer Click en "Crear repositorio".  
 
-  ![Configuración del repositorio](https://github.com/Shiroses/Documentacion/blob/main/Resources/Images/CGitPag1.png)
+    ![Configuración del repositorio](https://github.com/Shiroses/Documentacion/blob/main/Resources/Git_Github_Y_VSCode/Images/CGitPag1.png)
 
 3. **Getting Started de GitHub**  
   GitHub te mostrará una guía rápida para configurar tu repositorio y distintas formas de conectar tu editor de texto.
 
-  ![Guía de inicio](https://github.com/Shiroses/Documentacion/blob/main/Resources/Images/CGitPag2.png)
+  ![Guía de inicio](https://github.com/Shiroses/Documentacion/blob/main/Resources/Git_Github_Y_VSCode/Images/CGitPag2.png)
 
 ¡Listo! Ya tienes tu repositorio creado en GitHub. Ahora vamos a configurarlo para trabajar desde tu editor de texto.
 
@@ -53,14 +53,14 @@ Para empezar un repositorio hay dos formas principales de hacerlo: directamente 
 4. **Abrir VS Code**  
    Selecciona la carpeta donde vas a almacenar tu repositorio.
 
-   ![Abrir VS Code](https://github.com/Shiroses/Documentacion/blob/main/Resources/Images/CVSCodePag1.png)
+   ![Abrir VS Code](https://github.com/Shiroses/Documentacion/blob/main/Resources/Git_Github_Y_VSCode/Images/CVSCodePag1.png)
 
 5. **Explorador y terminal**  
    - A la izquierda tienes el **explorador de archivos** para ver y crear carpetas/archivos.
    - Abajo está la **terminal integrada**. Puedes abrirla con el atajo:  
      **Ctrl + Shift + ñ** o **Ctrl + Shift + `** (según tu configuración).
 
-   ![Explorador y terminal](https://github.com/Shiroses/Documentacion/blob/main/Resources/Images/CVSCodePag2.png)
+   ![Explorador y terminal](https://github.com/Shiroses/Documentacion/blob/main/Resources/Git_Github_Y_VSCode/Images/CVSCodePag2.png)
 
 6. **Conectar el repositorio local con GitHub**  
    En la terminal, ejecuta los siguientes comandos:
@@ -83,25 +83,25 @@ Para empezar un repositorio hay dos formas principales de hacerlo: directamente 
    >💡 **Recuerda:**  
    > La extensión `.md` corresponde a **Markdown**, un formato de texto ligero que permite dar formato y estructura a tus documentos de manera sencilla, similar a un bloc de notas pero con opciones de estilo y organización.  
 
-   ![Abrir carpeta en VS Code](https://github.com/Shiroses/Documentacion/blob/main/Resources/Images/CVSCodePag1.png)
+   ![Abrir carpeta en VS Code](https://github.com/Shiroses/Documentacion/blob/main/Resources/Git_Github_Y_VSCode/Images/CVSCodePag1.png)
 
 - Así se verá tu espacio de trabajo:
 
-  ![Vista de carpeta y archivo](https://github.com/Shiroses/Documentacion/blob/main/Resources/Images/CVSCodePag3.1.png)
+  ![Vista de carpeta y archivo](https://github.com/Shiroses/Documentacion/blob/main/Resources/Git_Github_Y_VSCode/Images/CVSCodePag3.1.png)
 
 2. **Ir al control de versiones**  
    Haz clic en el ícono de control de versiones (barra lateral izquierda). Aparecerán dos opciones, selecciona **Publicar en GitHub**.
 
-   ![Control de versiones](https://github.com/Shiroses/Documentacion/blob/main/Resources/Images/CVSCodePag4.png)
+   ![Control de versiones](https://github.com/Shiroses/Documentacion/blob/main/Resources/Git_Github_Y_VSCode/Images/CVSCodePag4.png)
 
 3. **Configurar el repositorio**  
    En la parte superior aparecerá una ventana para configurar el nombre y la visibilidad del repositorio (público o privado).
 
-   ![Configuración de repositorio](https://github.com/Shiroses/Documentacion/blob/main/Resources/Images/CVSCodePag4.1.png)
+   ![Configuración de repositorio](https://github.com/Shiroses/Documentacion/blob/main/Resources/Git_Github_Y_VSCode/Images/CVSCodePag4.1.png)
 
 - Confirma los archivos que se subirán (por ejemplo, `README.md`) y haz clic en **OK**.
 
-  ![Confirmar archivos](https://github.com/Shiroses/Documentacion/blob/main/Resources/Images/CVSCodePag4.2.png)
+  ![Confirmar archivos](https://github.com/Shiroses/Documentacion/blob/main/Resources/Git_Github_Y_VSCode/Images/CVSCodePag4.2.png)
 
 ¡Listo! Así terminas de crear y conectar tu repositorio con GitHub directamente desde VS Code, todo en unos pocos clics.
 
@@ -128,7 +128,7 @@ Existen varias formas de hacerlo. Aquí veremos las más comunes: usando la **te
 1. **Abrir la terminal integrada**  
    Usa el atajo `Ctrl + Shift + ñ` o ``Ctrl + Shift + ` `` para abrir una nueva terminal, o ve al menú `Terminal` en la parte superior y selecciona `Nueva Terminal`.
 
-   ![Abrir terminal en VS Code](https://github.com/Shiroses/Documentacion/blob/main/Resources/Images/CVSCodePag2.png)
+   ![Abrir terminal en VS Code](https://github.com/Shiroses/Documentacion/blob/main/Resources/Git_Github_Y_VSCode/Images/CVSCodePag2.png)
 
 2. **Preparar los archivos para el commit**  
    Indica a Git cuáles archivos quieres preparar con el comando:
@@ -182,14 +182,14 @@ Con esto terminamos de hacer el commit desde la terminal. Como puedes ver, es un
    - **Pestaña de cambios y staging:** donde puedes preparar archivos para el commit.
    - **Pestaña de historial:** donde puedes ver los commits realizados y sus mensajes.
 
-   ![Control de versiones en VS Code](https://github.com/Shiroses/Documentacion/blob/main/Resources/Images/ComVSCodePag1.png)
+   ![Control de versiones en VS Code](https://github.com/Shiroses/Documentacion/blob/main/Resources/Git_Github_Y_VSCode/Images/ComVSCodePag1.png)
 
 2. **Preparar archivos para el commit**  
    En la pestaña de cambios, al pasar el mouse sobre "Changes" verás varios íconos:
    - El ícono `+` en la pestaña Changes prepara **todos** los archivos editados o agregados.
    - El ícono `+` junto a cada archivo prepara **solo ese archivo**.
 
-   ![Preparar archivos para commit](https://github.com/Shiroses/Documentacion/blob/main/Resources/Images/ComVSCodePag1.1.png)
+   ![Preparar archivos para commit](https://github.com/Shiroses/Documentacion/blob/main/Resources/Git_Github_Y_VSCode/Images/ComVSCodePag1.1.png)
 
 3. **Hacer el commit**  
    Una vez seleccionados los archivos, aparecerán como preparados y el botón de **Commit** se volverá azul. Escribe un mensaje descriptivo y haz clic en el botón para realizar el commit.
@@ -197,14 +197,14 @@ Con esto terminamos de hacer el commit desde la terminal. Como puedes ver, es un
 > 💭 **Recuerda:**  
 > El mensaje del commit debe ser claro y explicar brevemente qué cambios realizaste. Esto facilita el seguimiento y la colaboración en el proyecto.
 
-   ![Botón de commit](https://github.com/Shiroses/Documentacion/blob/main/Resources/Images/ComVSCodePag1.2.png)
+   ![Botón de commit](https://github.com/Shiroses/Documentacion/blob/main/Resources/Git_Github_Y_VSCode/Images/ComVSCodePag1.2.png)
 
 4. **Publicar los cambios (Push) al repositorio**  
    Tienes dos formas de subir tus cambios a GitHub:
    - **Botón de sincronizar:** Toma el archivo editado más reciente y sincroniza entre tu computadora y el repositorio trayendo tambien los archivos mas recientes. Es útil para proyectos personales donde sabes exactamente qué se ha editado.
    - **Botón de push en la pestaña de historial:** Publica el último commit hecho en tu computadora, pero **no** trae cambios del repositorio remoto.
 
-   ![Sincronizar o hacer push](https://github.com/Shiroses/Documentacion/blob/main/Resources/Images/ComVSCodePag1.3.png)
+   ![Sincronizar o hacer push](https://github.com/Shiroses/Documentacion/blob/main/Resources/Git_Github_Y_VSCode/Images/ComVSCodePag1.3.png)
 
 Realizar commits y publicar tus cambios en GitHub desde VS Code es un proceso sencillo y fundamental para mantener tu proyecto organizado y respaldado. Ya sea usando la terminal o la interfaz gráfica, lo importante es documentar bien tus cambios y mantener tu repositorio actualizado. ¡Sigue practicando y verás cómo se vuelve parte natural de tu flujo de trabajo!
 
@@ -270,7 +270,7 @@ De esta forma, puedes usar `fetch` para mantenerte informado de los cambios en e
 1. **En la ventana de control de versiones y en la pestaña de historial**  
    Podemos ver varios botones de izquierda a derecha: el selector de ramas, volver al punto actual de la rama, fetch, pull, push y actualizar el historial.
 
-   ![Botones de control de versiones en VS Code](https://github.com/Shiroses/Documentacion/blob/main/Resources/Images/PVSCodePag1.png)
+   ![Botones de control de versiones en VS Code](https://github.com/Shiroses/Documentacion/blob/main/Resources/Git_Github_Y_VSCode/Images/PVSCodePag1.png)
 
    Vamos a enfocarnos en las ramas y en fetch.  
    - Con el botón de **ramas** puedes cambiar qué ramas se muestran en la pestaña del historial.
@@ -281,7 +281,7 @@ De esta forma, puedes usar `fetch` para mantenerte informado de los cambios en e
 
    En la previsualización se abren dos ventanas: a la izquierda el archivo viejo y a la derecha el más nuevo. Las líneas rojas indican datos borrados y las verdes, datos agregados.
 
-   ![Previsualización de cambios](https://github.com/Shiroses/Documentacion/blob/main/Resources/Images/PVSCodePag2.png)
+   ![Previsualización de cambios](https://github.com/Shiroses/Documentacion/blob/main/Resources/Git_Github_Y_VSCode/Images/PVSCodePag2.png)
 
 Ya tienes los cambios del repositorio remoto. Ahora hay que combinarlos con la rama principal usando un `merge`.
 
@@ -351,7 +351,7 @@ Para hacer un pull desde VS Code
 
    También puedes usar el botón de **sincronizar**. Esto realiza un pull y un push, priorizando los archivos más recientes para la sobreescritura.
 
-   ![alt text](https://github.com/Shiroses/Documentacion/blob/main/Resources/Images/PVSCodePag3.png)
+   ![alt text](https://github.com/Shiroses/Documentacion/blob/main/Resources/Git_Github_Y_VSCode/Images/PVSCodePag3.png)
 
 ---
 
@@ -451,16 +451,16 @@ Y asi de rapido se pueden crear nuevas ramas apartir de ramas o commits ya exist
 
 Para crear ramas desde VS Code vamos a trabajar desde la página de control de versiones y nos vamos a enfocar en la *`pestaña de gráfica`* y *`cambios`*:
 
-![Inicio VS Code](<../Resources/Git, Github y VS Code/Images/ComVSCodePag1.png>)
+![Inicio VS Code](<../Resources/Git_Github_Y_VSCode/Images/ComVSCodePag1.png>)
 
 - **En el panel de Cambios:**
 
   - Le damos a los tres puntos.  
-  - En el menú seleccionamos `Rama...`.  
-  - En el submenú seleccionamos `Crear Rama...`.  
+  - En el menú seleccionamos `Rama...`
+  - En el submenú seleccionamos `Crear Rama...`
   - En la `toolbar` le ponemos un nuevo nombre y confirmamos.
 
-    <video controls src="../Resources/Git, Github y VS Code/Videos/NRama.mp4" title="Title"></video>
+    <video controls src="../Resources/Git_Github_Y_VSCode/Videos/NRama.mp4" title="Title"></video>
 
     Así quedaría la pestaña de gráfico. Como podemos ver, cambia de una vez a la nueva rama como si de `git checkout -b` se tratase.
 
@@ -473,7 +473,7 @@ También podemos crearla desde una rama existente:
   - En la `toolbar` seleccionamos la rama de la que vamos a sacar la nueva.  
   - Le ponemos un nuevo nombre y confirmamos.
 
-    <video controls src="../Resources/Git, Github y VS Code/Videos/CRRama.mp4" title="Title"></video>
+    <video controls src="../Resources/Git_Github_Y_VSCode/Videos/CRRama.mp4" title="Title"></video>
 
 O incluso desde un commit:
 
@@ -483,7 +483,7 @@ O incluso desde un commit:
   - En el menú seleccionamos `Crear rama...`
   - En la `toolbar`
 
-    <video controls src="../Resources/Git, Github y VS Code/Videos/CCRama.mp4" title="Title"></video>
+    <video controls src="../Resources/Git_Github_Y_VSCode/Videos/CCRama.mp4" title="Title"></video>
 
 Terminada la creación de rama, vamos a mirar cómo cambiar de ramas en VS Code:
 
@@ -493,7 +493,7 @@ Terminada la creación de rama, vamos a mirar cómo cambiar de ramas en VS Code:
   - En el menú seleccionamos `Checkout a...`
   - En la `toolbar` seleccionamos la rama a la que queremos cambiar.
 
-    <video controls src="../Resources/Git, Github y VS Code/Videos/SRama.mp4" title="Title"></video>
+    <video controls src="../Resources/Git_Github_Y_VSCode/Videos/SRama.mp4" title="Title"></video>
 
 Y así de sencillo podemos crear y cambiar de ramas en VS Code.
 
@@ -510,7 +510,7 @@ En esta pequeña sección vamos a revisar las raras ocasiones en las que es nece
 
 > Eliminar ramas innecesarias ayuda a mantener el repositorio **limpio** y **organizado**.
 
-⚠️⚠️**TEN EN CUENTA QUE ELIMINAR UNA RAMA NO NECESITA CONFIRMACION. USAR CON PRECAUCION**⚠️⚠️
+⚠️⚠️**TEN EN CUENTA QUE ELIMINAR UNA RAMA NO TE PIDE CONFIRMACION!!!. USAR CON PRECAUCION**⚠️⚠️
 
 1. **Borrando desde la terminal**
 
@@ -543,6 +543,6 @@ En esta pequeña sección vamos a revisar las raras ocasiones en las que es nece
 
     > No se puede eliminar la rama si estamos en la misma, asegúrate de estar en otra.
 
-    <video controls src="../Resources/Git, Github y VS Code/Videos/DRama.mp4" title="Title"></video>
+    <video controls src="../Resources/Git_Github_Y_VSCode/Videos/DRama.mp4" title="Title"></video>
 
 > En el video no se mostró, pero como la rama no ha hecho `merge` con otra rama, me pidió confirmación; solo deben darle a aceptar.
