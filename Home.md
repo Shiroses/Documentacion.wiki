@@ -1,18 +1,69 @@
-# 🚀 Documentación Básica General
-Bienvenido a esta guía práctica donde discutiremos sobre como manejar y usar tus proyectos de manera eficiente y otras cosas básicas.
+# 🌐 KnowledgeHub — Base de Conocimiento Colaborativa
 
-Esta guía funciona como un Database colaborativo, donde la idea es que todos podamos aportar, aprender y apoyarnos mutuamente, compartiendo conocimientos y buenas prácticas.
+> 🧭 Un espacio donde todos aprendemos, compartimos y mejoramos juntos.
 
-> Nota:
-> En este documento nos enfocaremos en temas basicos que estamos viendo y se ira actualizando apropiadamente o por sugerencias.
-> No cubriremos el proceso de instalación de Git o VS Code, ya que existen muchas guías excelentes sobre ese tema.
-> Este material está pensado para novatos, para que puedan apoyarse en un recurso concreto, sencillo y práctico.
+---
 
-¡Comencemos! 🚦
+## 📖 ¿Qué es KnowledgeHub?
 
-### * 📄 Contenido
+**KnowledgeHub** es una iniciativa colaborativa pensada para centralizar el conocimiento sobre **desarrollo, documentación y buenas prácticas** en proyectos.  
+Aquí encontrarás guías, ejemplos y recursos para ayudarte a trabajar de forma más **eficiente, organizada y profesional**.
 
-- 🔀 [Git, GitHub y VS Code](Git)
-  - 🛠️ Cómo crear un repositorio
-  - 📝 Cómo hacer stage, commit y push
-  - 🔄 Uso de fetch, pull y merge
+El objetivo es construir una **base de conocimiento abierta**, donde cada contribución cuenta y el aprendizaje sea lo mas fácil de entender. 💪
+
+---
+
+## 📂 Contenido Principal
+
+<details>
+<summary>🖥️ <strong>Git, GitHub y VS Code</strong></summary>
+
+> Guías prácticas sobre control de versiones y entornos de desarrollo.
+
+- 🛠️ **Cómo crear un repositorio**  
+- 📝 **Stage, Commit y Push**  
+- 🔄 **Uso de Fetch, Pull y Merge**
+
+</details>
+
+<details>
+<summary>⚗️ <strong>Pseudocódigo</strong></summary>
+
+> Conceptos fundamentales para estructurar la lógica y el flujo de un programa.
+
+- 🧠 **Tablas de Verdades**  
+- 🔢 **Variables y Operadores Aritméticos**  
+- ⚙️ **Estructuras, Condicionales y Ciclos**  
+- 📟 **Parámetros, Funciones y Subalgoritmos**
+
+</details>
+
+---
+
+## 🛠️ Cómo Contribuir
+
+¿Quieres aportar a esta base de conocimiento?  
+¡Nos encantaría contar contigo! ✨
+
+1. **Revisa los temas existentes** o crea uno nuevo.  
+2. **Aporta tus ejemplos, guías o explicaciones** con un lenguaje claro y ordenado.  
+3. **Envía tus cambios** mediante un *Pull Request* o edita directamente desde la Wiki.  
+
+> [!Tip]
+> Recuerda mantener la coherencia visual y estructural del contenido.
+
+---
+
+## 💬 Comunidad
+
+Si tienes ideas, dudas o sugerencias, puedes:
+
+- Abrir un **[Issue en GitHub](https://github.com/Shiroses/Documentacion/issues)**  
+- Escribirnos en la sección de comentarios de esta Wiki  
+- O simplemente aportar tu experiencia en los temas activos  
+
+> 🧩 *Cada aporte, por pequeño que parezca, ayuda a construir un mejor repositorio.*
+
+---
+
+**Hecho con ❤️ por la comunidad de [Shiroses](https://github.com/Shiroses)**
