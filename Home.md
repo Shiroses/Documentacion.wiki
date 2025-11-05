@@ -20,9 +20,10 @@ El objetivo es construir una **base de conocimiento abierta**, donde cada contri
 
 > Guías prácticas sobre control de versiones y entornos de desarrollo.
 
-- 🛠️ **Cómo crear un repositorio**  
-- 📝 **Stage, Commit y Push**  
-- 🔄 **Uso de Fetch, Pull y Merge**
+- [🛠️ **Creación**](https://github.com/Shiroses/Documentacion/blob/main/GitHub/Create.md)  
+- [📝 **Commit y Push**](https://github.com/Shiroses/Documentacion/blob/main/GitHub/CommitPush.md)  
+- [🔄 **Fetch y Pull**](https://github.com/Shiroses/Documentacion/blob/main/GitHub/FetchPull.md)  
+- [🔀 **Ramas**](https://github.com/Shiroses/Documentacion/blob/main/GitHub/Branches.md)  
 
 </details>
 
@@ -31,10 +32,10 @@ El objetivo es construir una **base de conocimiento abierta**, donde cada contri
 
 > Conceptos fundamentales para estructurar la lógica y el flujo de un programa.
 
-- 🧠 **Tablas de Verdades**  
-- 🔢 **Variables y Operadores Aritméticos**  
-- ⚙️ **Estructuras, Condicionales y Ciclos**  
-- 📟 **Parámetros, Funciones y Subalgoritmos**
+- [🧠 **Tablas de Verdades**](https://github.com/Shiroses/Documentacion/blob/main/PseInt%20(PseudoCodigo)/Tablas_De_Verdades.md)  
+- [🔢 **Variables y Operadores Aritméticos**](https://github.com/Shiroses/Documentacion/blob/main/PseInt%20(PseudoCodigo)/Variables_Y_Operadores_Arimeticos.md)  
+- [⚙️ **Estructuras, Condicionales y Ciclos**](https://github.com/Shiroses/Documentacion/blob/main/PseInt%20(PseudoCodigo)/Estructuras_Condicionales_Y_Ciclos.md)  
+- [📟 **Parámetros, Funciones y Subalgoritmos**](https://github.com/Shiroses/Documentacion/blob/main/PseInt%20(PseudoCodigo)/Parametros_Funciones_Y_SubAlgoritmos.md)
 
 </details>
 
